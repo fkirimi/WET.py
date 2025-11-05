@@ -1,9 +1,35 @@
-[{
-  "Transaction Name": ["Opening Balance"],
-  "Date": [],
-  "Amount (Kes)": [0.0],
-  "Note": ["Initial balance"],
-  "Status": ["Confirmed"],
-  "Transaction type": [],
-  "Category": []
-}]
+[
+    {
+        "Transaction Name": [
+            "Opening Balance"
+        ],
+        "Date": [],
+        "Amount (Kes)": [
+            0.0
+        ],
+        "Note": [
+            "Initial balance"
+        ],
+        "Status": [
+            "Confirmed"
+        ],
+        "Transaction type": [],
+        "Category": []
+    },
+    {
+        "period": "October 2025 - Week 43",
+        "overall_budget": 3000,
+        "items": [
+            {
+                "category": "Debt Repayment",
+                "subcategory": "Fuliza",
+                "amount": 900
+            },
+            {
+                "category": "Education",
+                "subcategory": "",
+                "amount": 100
+            }
+        ]
+    }
+]
