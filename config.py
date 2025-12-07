@@ -1,8 +1,29 @@
 from pathlib import Path
 import json
+import os
 
 # Set base directory explicitly to your project data folder
 BASE_DIR = Path(r"C:\Users\fkiri\WET-Finance App\data")
+DB_PATH = "assets.db"
+TRANSACTION_JSON = "saved_transactions.json"
+AV_API_KEY = os.getenv("ALPHAVANTAGE_API_KEY", "YOUR_ALPHA_VANTAGE_KEY")  # Replace with your key
+
+#main_colors are in order: dark blue, grey, faded blue,
+main_colors = ['#1e1f33','#404264','#5C6BCE',"#F28C8C", "#E5E57F",
+               "#7DDC90", "#5C6BCE", "#C278E3",'#D95555']
+
+'''dark_colors = ['midnightblue', 'darkslateblue', 'darkolivegreen',
+               'darkslategray', 'darkblue', 'darkmagenta', 'darkred',
+               'darkgreen', 'navy', 'purple', 'maroon', 'saddlebrown']'''
+
+dark_colors = ['#191970', '#483D8B', '#556B2F', '#2F4F4F', '#00008B',
+               '#8B008B', '#8B0000', '#006400', '#000080',
+               '#800080', '#800000', '#8B4513']
+
+light_colors = ['#B57EDC', '#25FFFF', '#26E3E0', '#4ACADE',
+                '#38A6D9', '#4076D9', '#3854BD']
+
+bright_colors = ['#4E7DA6', '#78BFB8', '#F27F1B', '#D95555', '#F2F2F2']
 
 # Ensure directory exists
 BASE_DIR.mkdir(parents=True, exist_ok=True)
@@ -36,6 +57,18 @@ EXPORT_COLUMNS = [
     'transaction_type', 'payment_method'
 ]
 
+EXPECTED_COLUMNS = [
+    "date",
+    "week",
+    "amount(kes)",
+    "transaction fees",
+    "transaction type",
+    "category",
+    "subcategory",
+    "payment method",
+    "item description (money in)",
+    "item description (money out)",
+]
 # Initialize default categories
 DEFAULT_CATEGORIES = {
     "Savings & Investment": ["Mshwari", "Sacco", "Chama", "MMF"],

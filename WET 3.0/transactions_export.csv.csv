@@ -1,0 +1,553 @@
+date,week,amount(kes),transaction fees,transaction type,category,subcategory,payment method,item description (money in),item description (money out)
+2025-07-28,31,116495.0,0.0,debit,Salary,None,Bank Transfer,Sal_Aug_KDI,
+2025-07-06,27,17500.0,62.0,debit,Debtors,None,M-Pesa,mpesa to bank,
+2025-07-06,27,1157.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,Shell DAD
+2025-07-08,28,200.0,0.0,credit,Utilities,Airtime,M-Pesa,,Safaricom
+2025-07-09,28,550.0,14.0,credit,Food & Beverages,Market,M-Pesa,,Ndunyo
+2025-07-09,28,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Matatu
+2025-07-10,28,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Matatu
+2025-07-10,28,322.0,5.0,credit,Food & Beverages,Take-out,M-Pesa,,lunch at work
+2025-07-10,28,550.0,12.98,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-07-10,28,1000.0,9.99,credit,Utilities,Electricity,M-Pesa,,Tokens
+2025-07-11,28,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Matatu
+2025-07-11,28,100.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,breakfast at work
+2025-07-11,28,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Matatu
+2025-07-11,28,200.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-07-11,28,250.0,7.0,credit,Food & Beverages,Take-out,M-Pesa,,Tinroof
+2025-07-11,28,1152.0,0.0,credit,Food & Beverages,Supermarket,M-Pesa,,Carrefour
+2025-07-11,28,29.99,0.0,credit,Transport,Public Transport,M-Pesa,,Tuk tuk
+2025-07-11,28,250.0,6.99,credit,Miscellaneous,Other,M-Pesa,,Za
+2025-07-12,28,2980.89,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,
+2025-07-12,28,500.0,0.0,credit,Personal Care,Salon,M-Pesa,,Jefline
+2025-07-12,28,0.0,108.0,credit,Miscellaneous,Transaction charges,M-Pesa,,
+2025-07-12,28,850.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-07-12,28,2850.0,0.0,credit,Entertainment,Outings,M-Pesa,,Darque experience
+2025-07-12,28,30.0,0.0,credit,Transport,Public Transport,M-Pesa,,Tuk tuk
+2025-07-12,28,10.0,0.0,credit,Utilities,Airtime,M-Pesa,,Safaricom
+2025-07-12,28,0.0,20.0,credit,Miscellaneous,Transaction charges,M-Pesa,,NCBA 
+2025-07-12,28,60.0,0.0,credit,Transport,Public Transport,M-Pesa,,matatu
+2025-07-12,28,610.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-07-12,28,0.0,309.0,credit,Miscellaneous,Transaction charges,M-Pesa,,withdrawal charges
+2025-07-13,28,9200.0,0.0,credit,Savings & Investment,Chama,Cash,,MALI 
+2025-07-12,28,53600.0,0.0,credit,Debt Repayment,Loan,Cash,,MALI 
+2025-07-12,28,297000.0,0.0,debit,Loan,None,Cash,MALI,
+2025-07-12,28,0.0,3000.0,credit,Miscellaneous,Transaction charges,Cash,,MALI loan processing fee
+2025-07-12,28,280.0,7.0,credit,Food & Beverages,Take-out,M-Pesa,,Mali Sheratton
+2025-07-12,28,290.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-07-13,28,210.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-07-13,28,2623.14,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,
+2025-07-13,28,40054.0,108.0,credit,Savings & Investment,Chama,M-Pesa,,Empowerment
+2025-07-13,28,30.0,0.0,credit,Transport,Public Transport,M-Pesa,,TukTuk
+2025-07-13,28,720.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,uber
+2025-07-13,28,2459.24,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,
+2025-07-13,28,300.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-07-13,28,500.0,7.0,credit,Transport,Fuel,M-Pesa,,mbuki
+2025-07-13,28,1750.0,33.0,credit,Food & Beverages,Supermarket,M-Pesa,,Jaza
+2025-07-13,28,220000.0,0.0,debit,Savings,None,M-Pesa,Empowerment,
+2025-07-13,28,60000.0,108.0,credit,Housing & Rent,Rent,M-Pesa,,
+2025-07-13,28,0.0,108.0,credit,Miscellaneous,Transaction charges,M-Pesa,,NCBA
+2025-07-13,28,26.0,0.0,credit,Utilities,Airtime,M-Pesa,,
+2025-07-14,29,900.0,0.0,credit,Miscellaneous,Other,M-Pesa,,KDI Reimbursement 
+2025-07-14,29,16000.0,0.0,debit,Reimbursement,None,M-Pesa,AMREF Shares,
+2025-07-14,29,310.0,7.0,credit,Food & Beverages,Take-out,M-Pesa,,at work 
+2025-07-14,29,0.0,99.0,credit,Miscellaneous,Transaction charges,M-Pesa,,NCBA
+2025-07-14,29,590.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-07-14,29,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,Za
+2025-07-14,29,4000.0,34.0,credit,Utilities,Electricity,M-Pesa,,Tokens
+2025-07-15,29,2000.0,33.0,credit,Entertainment,Events,M-Pesa,,Kajeje
+2025-07-15,29,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Mat to work
+2025-07-15,29,250.0,7.0,credit,Food & Beverages,Take-out,M-Pesa,,Food @ work
+2025-07-15,29,50.0,0.0,credit,Transport,Public Transport,M-Pesa,,Mat from work
+2025-07-16,29,20.0,0.0,credit,Utilities,Airtime,M-Pesa,,
+2025-07-16,29,580.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,uber
+2025-07-16,29,280.0,7.0,credit,Transport,Public Transport,M-Pesa,,Mat from work
+2025-07-16,29,2410.0,33.0,credit,Food & Beverages,Take-out,M-Pesa,,Mose base
+2025-07-16,29,1700.0,33.0,credit,Food & Beverages,Supermarket,M-Pesa,,Glovo
+2025-07-17,29,0.0,100.0,credit,Miscellaneous,Transaction charges,M-Pesa,,
+2025-07-17,29,50.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,Karen end
+2025-07-17,29,1000.0,10.0,credit,Utilities,Water,M-Pesa,,Karen end
+2025-07-17,29,80.0,0.0,credit,Transport,Public Transport,M-Pesa,,Mat to work
+2025-07-17,29,1000.0,13.0,credit,lent out,private loans,M-Pesa,,Mercy
+2025-07-17,29,3607.87,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,
+2025-07-17,29,140000.0,108.0,credit,Debt Repayment,Loan,M-Pesa,,Equity
+2025-07-17,29,1020.0,0.0,credit,Food & Beverages,Supermarket,Cash,,QM Karen
+2025-07-17,29,80.0,0.0,credit,Transport,Public Transport,M-Pesa,,Mat
+2025-07-17,29,60.0,0.0,credit,Transport,Public Transport,M-Pesa,,Tuktuk
+2025-07-17,29,140.0,7.0,credit,Transport,Public Transport,M-Pesa,,Tuktuk
+2025-07-17,29,600.0,23.0,credit,Transport,Cab/taxi,Cash,,Date night
+2025-07-12,28,1000.0,0.0,credit,Food & Beverages,Supermarket,Cash,,
+2025-07-17,29,1600.0,0.0,credit,Transport,Cab/taxi,Cash,,
+2025-07-18,29,100.0,0.0,credit,Transport,Public Transport,Cash,,
+2025-07-18,29,1000.0,0.0,credit,Transport,transit fee,Cash,,delivery
+2025-07-19,29,25000.0,0.0,credit,Shopping,electronics,Cash,,RO water plant
+2025-07-20,29,1430.0,0.0,credit,Transport,Cab/taxi,Cash,,
+2025-07-23,30,1450.0,0.0,credit,Food & Beverages,Market,Cash,,
+2025-07-23,30,130.0,0.0,credit,Transport,Public Transport,Cash,,
+2025-07-23,30,100000.0,0.0,credit,Savings & Investment,MMF,Cash,,Sanlam
+2025-07-23,30,3785.0,0.0,credit,Gifts & Donations,Gifts,Cash,,Ashley's birthday
+2025-07-23,30,600.0,0.0,credit,Transport,Cab/taxi,Cash,,Ashley's birthday
+2025-07-23,30,1700.0,0.0,credit,Entertainment,Outings,Cash,,Ashley's birthday
+2025-07-23,30,50.0,0.0,credit,Transport,Parking,Cash,,Ashley's birthday
+2025-07-21,30,500.0,0.0,credit,Food & Beverages,Take-out,Cash,,
+2025-07-21,30,200.0,0.0,credit,Housing & Rent,Cleaning,Cash,,
+2025-07-21,30,200.0,0.0,credit,Transport,Public Transport,Cash,,
+2025-07-26,30,2200.0,0.0,credit,Entertainment,Outings,Cash,,
+2025-07-26,30,800.0,0.0,credit,Personal Care,Salon,Cash,,
+2025-07-26,30,100.0,0.0,credit,Entertainment,Events,Cash,,tip
+2025-08-02,31,1000.0,0.0,credit,Transport,Public Transport,Bank Transfer,,from Meru
+2025-08-02,31,60000.0,108.0,credit,Housing & Rent,Rent,M-Pesa,,Meadows_August
+2025-08-02,31,1240.0,29.0,credit,Transport,Public Transport,M-Pesa,,Matatu
+2025-08-02,31,820.0,0.0,credit,Gifts & Donations,Family Support,Bank Transfer,,Mums rice
+2025-08-03,31,1500.0,0.0,credit,Gifts & Donations,Family Support,Bank Transfer,,sent to dad
+2025-08-03,31,400.0,0.0,credit,Food & Beverages,Supermarket,Bank Transfer,,Nice supermarket
+2025-08-03,31,800.0,0.0,credit,Transport,Cab/taxi,Bank Transfer,,from CBD
+2025-08-05,32,480.0,0.0,credit,Food & Beverages,Take-out,Bank Transfer,,Snacks in the office
+2025-08-05,32,1000.0,0.0,credit,Transport,Cab/taxi,Bank Transfer,,from office
+2025-08-06,32,1500.0,0.0,credit,lent out,private loans,Bank Transfer,,to Mercy
+2025-08-09,32,200.0,0.0,credit,Transport,Cab/taxi,Bank Transfer,,Uber
+2025-08-09,32,1000.0,0.0,credit,Transport,Cab/taxi,Cash,,Uber
+2025-08-10,32,250.0,0.0,credit,Food & Beverages,Take-out,Bank Transfer,,Johny fruits
+2025-08-10,32,300.0,0.0,credit,Transport,Public Transport,Bank Transfer,,boda boda
+2025-08-16,33,240.0,0.0,credit,Food & Beverages,Supermarket,Bank Transfer,,Jaza
+2025-08-16,33,327.0,0.0,credit,Housing & Rent,Cleaning,Bank Transfer,,Joyce
+2025-08-18,34,30.0,0.0,credit,Transport,Public Transport,Bank Transfer,,Matatu
+2025-08-27,35,116496.0,0.0,debit,Salary,None,Bank Transfer,Sal_Aug,
+2025-08-28,35,1700.0,0.0,credit,Miscellaneous,Other,Bank Transfer,,Vape
+2025-08-28,35,20360.0,0.0,credit,Subscriptions,professional license,Bank Transfer,,LSK
+2025-08-28,35,2000.0,0.0,credit,Transport,Fuel,Bank Transfer,,
+2025-08-28,35,4000.0,0.0,credit,Entertainment,Outings,Bank Transfer,,The Bull karen date night
+2025-08-29,35,1000.0,0.0,credit,Food & Beverages,Market,Bank Transfer,,Honey
+2025-08-30,35,1000.0,0.0,credit,Transport,Fuel,Bank Transfer,,
+2025-08-30,35,980.0,0.0,credit,Gifts & Donations,Family Support,Bank Transfer,,Dad's medication
+2025-08-30,35,16000.0,0.0,debit,Stipend,None,Bank Transfer,Kalo visit 2,
+2025-08-31,35,3190.0,0.0,credit,Gifts & Donations,Family Support,Bank Transfer,,Mum's gas
+2025-08-31,35,400.0,0.0,credit,Gifts & Donations,Family Support,Bank Transfer,,Mum's fruits & water
+2025-08-03,31,50.0,0.0,credit,Utilities,Airtime,M-Pesa,,
+2025-08-02,31,590.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,Shell DAD
+2025-08-02,31,1000.0,0.0,credit,Utilities,Airtime,M-Pesa,,SAFARICOM
+2025-08-03,31,2250.0,45.0,credit,Personal Care,Apparel,M-Pesa,,Pop up Market Karen
+2025-08-04,32,1594.31,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,Mpesa
+2025-08-05,32,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,za
+2025-08-08,32,1373.69,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,Mpesa
+2025-08-16,33,10.0,0.0,credit,Utilities,Airtime,M-Pesa,,Safaricom
+2025-08-19,34,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,za
+2025-08-19,34,850.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,Costar cafe
+2025-08-24,34,200.0,7.0,credit,Personal Care,Apparel,M-Pesa,,socks
+2025-08-26,35,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,za
+2025-08-27,35,1299.56,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,Mpesa
+2025-08-27,35,2100.0,33.0,credit,Personal Care,Salon,M-Pesa,,Mary
+2025-08-27,35,200.0,7.0,credit,Food & Beverages,Take-out,M-Pesa,,
+2025-08-27,35,660.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-08-27,35,1350.0,23.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-08-28,35,300.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-08-28,35,1400.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-08-03,31,1200.0,29.0,credit,Gifts & Donations,Family Support,M-Pesa,,Test
+2025-08-03,31,20.0,0.0,credit,Transport,transit fee,M-Pesa,,Hand porter
+2025-08-04,32,220.0,0.0,credit,Transport,Public Transport,M-Pesa,,to and from work
+2025-08-05,32,160.0,0.0,credit,Transport,Public Transport,M-Pesa,,to and from work
+2025-08-06,32,240.0,0.0,credit,Transport,Public Transport,M-Pesa,,to and from work
+2025-08-06,32,40.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,snack at work
+2025-08-07,32,4100.0,0.0,credit,Utilities,Internet,M-Pesa,,Safaricom Home
+2025-08-07,32,55.0,0.0,credit,Debt Repayment,loan expenses,M-Pesa,,KCB Mpesa
+2025-08-07,32,6000.0,42.0,credit,Gifts & Donations,Family Support,M-Pesa,,SHA contribution 2025-26
+2025-08-07,32,320.0,7.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-08-08,32,1000.0,0.0,debit,Debtors,None,M-Pesa,MERCY,
+2025-08-08,32,2000.0,20.0,credit,Utilities,Water,M-Pesa,,Meadows_Aug
+2025-08-10,32,300.0,0.0,debit,Windfall,None,M-Pesa,Rodinia,
+2025-08-10,32,7163.88,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,Safaricom
+2025-08-10,32,1408.0,0.0,credit,Food & Beverages,Supermarket,M-Pesa,,Carrefour
+2025-08-11,33,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-08-11,33,60.0,0.0,debit,Windfall,None,M-Pesa,Rodinia,
+2025-08-11,33,10000.0,0.0,debit,Debtors,None,M-Pesa,Mercy,
+2025-08-10,32,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-08-11,33,1916.45,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,Mpesa
+2025-08-11,33,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,za
+2025-08-12,33,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-08-12,33,50.0,11.0,credit,Miscellaneous,Transaction charges,M-Pesa,,withdrawal to cash
+2025-08-12,33,129.96,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-08-13,33,3400.0,52.0,credit,Food & Beverages,Market,M-Pesa,,Ndunyo 
+2025-08-13,33,60.0,0.0,credit,Transport,Public Transport,M-Pesa,,Ndunyo 
+2025-08-13,33,850.0,0.0,credit,Housing & Rent,Maintenance,M-Pesa,,Heater switch
+2025-08-14,33,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Mtero
+2025-08-14,33,510.0,14.0,credit,Food & Beverages,Take-out,M-Pesa,,at work
+2025-08-14,33,9000.0,115.0,credit,Gifts & Donations,Family Support,M-Pesa,,Dad's consultation fee
+2025-08-14,33,700.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-08-14,33,11000.0,0.0,debit,Reimbursement,None,M-Pesa,Dad,
+2025-08-14,33,160.0,7.0,credit,Transport,Public Transport,M-Pesa,,boda
+2025-08-14,33,10707.0,57.0,credit,Gifts & Donations,Family Support,M-Pesa,,Dad's medication
+2025-08-14,33,130.0,7.0,credit,Transport,Public Transport,M-Pesa,,boda
+2025-08-14,33,3500.0,0.0,debit,Reimbursement,None,M-Pesa,Dad,
+2025-08-15,33,1140.0,23.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-08-15,33,450.0,7.0,credit,Gifts & Donations,Family Support,M-Pesa,,Dad's medication
+2025-08-15,33,850.0,0.0,debit,Stipend,None,M-Pesa,PSN,
+2025-08-15,33,150.0,0.0,credit,Food & Beverages,Market,M-Pesa,,Johny fruits
+2025-08-15,33,1540.0,33.0,credit,Food & Beverages,Supermarket,M-Pesa,,Carrefour
+2025-08-15,33,500.0,7.0,credit,Housing & Rent,Maintenance,M-Pesa,,Heater switch replacement
+2025-08-16,33,6500.0,0.0,debit,Reimbursement,None,M-Pesa,Dad,
+2025-08-16,33,30000.0,0.0,debit,Loan,None,M-Pesa,KCB Mpesa ,
+2025-08-16,33,30000.0,0.0,credit,lent out,private loans,M-Pesa,,Teki
+2025-08-16,33,9000.0,0.0,credit,Savings & Investment,Chama,M-Pesa,,MALI
+2025-08-16,33,15000.0,0.0,credit,Debt Repayment,Loan,Cash,,MALI
+2025-08-16,33,597.0,108.0,credit,Miscellaneous,Other,Cash,,MALI fine & welfare 
+2025-08-16,33,690.0,10.0,credit,Gifts & Donations,Family Support,M-Pesa,,Dad's medication
+2025-08-16,33,100.0,0.0,credit,Food & Beverages,Market,M-Pesa,,Johny fruits
+2025-08-17,33,3000.0,0.0,debit,Reimbursement,None,M-Pesa,Dad,
+2025-08-17,33,579.98,0.0,credit,Transport,Cab/taxi,M-Pesa,,Uber to Coptic
+2025-08-17,33,7700.0,30.0,credit,Gifts & Donations,Family Support,M-Pesa,,Consultation fees - Coptic
+2025-08-17,33,250.0,4.98,credit,Food & Beverages,Take-out,M-Pesa,,Coptic cafeteria
+2025-08-17,33,925.0,10.0,credit,Gifts & Donations,Family Support,M-Pesa,,Coptic 
+2025-08-17,33,3500.0,0.0,debit,Reimbursement,None,M-Pesa,Dad,
+2025-08-17,33,1560.0,10.0,credit,Gifts & Donations,Family Support,M-Pesa,,coptic
+2025-08-17,33,600.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber from coptic
+2025-08-17,33,480.0,7.0,credit,Food & Beverages,Take-out,M-Pesa,,Chicken Inn
+2025-08-18,34,30.0,0.0,credit,Transport,Public Transport,Cash,,Tuk tuk
+2025-08-18,34,80.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-08-18,34,5000.0,0.0,debit,Reimbursement,None,M-Pesa,Dad,
+2025-08-18,34,60.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-08-18,34,650.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-08-19,34,690.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-08-19,34,50.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,snack
+2025-08-19,34,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-08-19,34,200.0,7.0,credit,Gifts & Donations,Charity,M-Pesa,,Jackie
+2025-08-19,34,1000.0,13.0,credit,Gifts & Donations,Charity,M-Pesa,,Beatrice
+2025-08-20,34,7498.0,0.0,credit,Shopping,electronics,M-Pesa,,Von Heater
+2025-08-20,34,3000.0,0.0,debit,Windfall,None,M-Pesa,Silas,
+2025-08-20,34,400.0,7.0,credit,Transport,transit fee,M-Pesa,,heater delivery
+2025-08-21,34,1000.0,10.0,credit,Utilities,Electricity,M-Pesa,,tokens
+2025-08-21,34,2160.0,0.0,credit,Food & Beverages,Supermarket,M-Pesa,,carrefour 
+2025-08-21,34,160.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,Mutura
+2025-08-21,34,679.0,0.0,credit,Food & Beverages,Supermarket,M-Pesa,,Jaza
+2025-08-22,34,133500.0,0.0,debit,Reimbursement,None,M-Pesa,Dad,
+2025-08-22,34,790.0,13.0,credit,Transport,Public Transport,M-Pesa,,Uber
+2025-08-22,34,3769.0,40.0,credit,Gifts & Donations,Family Support,M-Pesa,,Nairobi west Hosp
+2025-08-22,34,270.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,Albayt rooftop
+2025-08-22,34,3000.0,0.0,debit,Windfall,None,M-Pesa,,
+2025-08-22,34,1138.6,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,
+2025-08-22,34,8000.0,90.0,credit,Gifts & Donations,Family Support,M-Pesa,,Ambulance
+2025-08-22,34,20000.0,62.0,credit,Gifts & Donations,Family Support,M-Pesa,,KU referral hosp
+2025-08-23,34,2000.0,0.0,debit,Windfall,None,Cash,,
+2025-08-23,34,2000.0,11.0,credit,Transport,Fuel,Cash,,
+2025-08-23,34,4000.0,22.0,credit,Transport,Fuel,Cash,,
+2025-08-23,34,594.0,10.0,credit,Transport,transit fee,M-Pesa,,Expressway
+2025-08-23,34,1000.0,29.0,credit,Miscellaneous,Other,M-Pesa,,fine
+2025-08-23,34,650.0,10.0,credit,Subscriptions,professional license,M-Pesa,,DL ecitizen
+2025-08-23,34,1200.0,23.0,credit,Transport,transit fee,M-Pesa,,groceries delivery
+2025-08-23,34,560.0,0.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-08-23,34,1300.0,23.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-08-24,34,1000.0,10.0,credit,Utilities,Electricity,M-Pesa,,Tokens
+2025-08-24,34,1400.0,23.0,credit,Miscellaneous,Other,M-Pesa,,car wash
+2025-08-24,34,2750.0,20.0,credit,Food & Beverages,Take-out,M-Pesa,,Choma bypass
+2025-08-24,34,300.0,7.0,credit,Gifts & Donations,Gifts,M-Pesa,,Mercy's car
+2025-08-24,34,594.0,10.0,credit,Transport,transit fee,M-Pesa,,Expressway
+2025-08-24,34,2000.0,11.0,credit,Transport,Fuel,M-Pesa,,
+2025-08-25,35,90.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,Java
+2025-08-25,35,5000.0,0.0,debit,Reimbursement,None,M-Pesa,Dad,
+2025-08-25,35,3000.0,16.5,credit,Transport,Fuel,M-Pesa,,
+2025-08-25,35,337.0,5.0,credit,Transport,transit fee,M-Pesa,,Expressway
+2025-08-26,35,6140.0,33.77,credit,lent out,private loans,M-Pesa,,car service
+2025-08-26,35,2000.0,33.0,credit,Gifts & Donations,Family Support,M-Pesa,,sent to Mum
+2025-08-26,35,50.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,snack
+2025-08-27,35,5000.0,0.0,debit,Loan,None,M-Pesa,KCB Mpesa,
+2025-08-27,35,295.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,Dine & Chug
+2025-08-27,35,0.0,53.0,credit,Miscellaneous,Transaction charges,M-Pesa,,send cash
+2025-08-27,35,11971.88,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,
+2025-08-27,35,2000.0,11.0,credit,Transport,Fuel,M-Pesa,,
+2025-08-27,35,120.0,0.0,credit,Miscellaneous,Other,M-Pesa,,newspapers
+2025-08-28,35,90.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,snack
+2025-08-28,35,337.0,5.0,credit,Transport,transit fee,M-Pesa,,Expressway
+2025-08-28,35,100.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,
+2025-08-30,35,200.0,0.0,debit,Windfall,None,M-Pesa,Mercy,
+2025-08-30,35,140.0,7.0,credit,Food & Beverages,Take-out,M-Pesa,,
+2025-08-30,35,40.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,
+2025-08-30,35,20000.0,0.0,debit,Reimbursement,None,M-Pesa,Dad,
+2025-08-30,35,96704.0,108.0,credit,Gifts & Donations,Family Support,M-Pesa,,KU referral Hosp
+2025-08-30,35,1448.23,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,
+2025-08-30,35,20000.0,0.0,debit,Windfall,None,M-Pesa,Koome,
+2025-08-30,35,5200.0,42.0,credit,lent out,private loans,M-Pesa,,car brakes repair
+2025-08-30,35,5000.0,0.0,debit,Windfall,None,M-Pesa,Mum,
+2025-08-30,35,7000.0,0.0,debit,Reimbursement,None,M-Pesa,dad,
+2025-08-30,35,9265.0,50.95,credit,Transport,Fuel,M-Pesa,,
+2025-08-30,35,1000.0,0.0,debit,Windfall,None,M-Pesa,Haron,
+2025-08-30,35,1920.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,
+2025-08-30,35,920.0,0.0,debit,Reimbursement,None,M-Pesa,Gatwiri,
+2025-08-30,35,1500.0,0.0,debit,Reimbursement,None,M-Pesa,dad,
+2025-08-30,35,2600.0,0.0,credit,Gifts & Donations,Family Support,M-Pesa,,dad's medication - Goodlife
+2025-08-30,35,905.0,10.0,credit,Gifts & Donations,Family Support,M-Pesa,,Mum's shopping
+2025-08-30,35,0.0,83.0,credit,Miscellaneous,Transaction charges,M-Pesa,,transfer to NCBA
+2025-08-31,35,600.0,0.0,credit,Gifts & Donations,Family Support,M-Pesa,,Marie Stopes
+2025-08-31,35,200.0,5.0,credit,Food & Beverages,Take-out,M-Pesa,,
+2025-08-31,35,2000.0,0.0,debit,Reimbursement,None,M-Pesa,dad,
+2025-08-31,35,250.0,7.0,credit,Food & Beverages,Market,M-Pesa,,Ayub fruits
+2025-08-31,35,300.0,5.0,credit,Food & Beverages,Take-out,M-Pesa,,Mavel Place
+2025-08-31,35,1500.0,8.25,credit,Transport,Fuel,M-Pesa,,
+2025-08-31,35,2000.0,0.0,debit,Reimbursement,None,M-Pesa,Mum,
+2025-08-31,35,200.0,0.0,credit,Transport,Fuel,M-Pesa,,
+2025-08-31,35,337.0,4.999999999999999,credit,Transport,transit fee,M-Pesa,,Expressway
+2025-08-31,35,1200.0,23.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-08-10,32,40054.0,0.0,credit,Savings & Investment,Chama,Bank Transfer,,Empowerment_Aug
+2025-09-01,36,60000.0,108.0,credit,Housing & Rent,Rent,M-Pesa,,Rent_Sep
+2025-09-01,36,4100.0,34.0,credit,Utilities,Internet,M-Pesa,,Saf Home
+2025-09-01,36,4000.0,34.0,credit,Utilities,Electricity,M-Pesa,,Tokens 
+2025-09-01,36,2000.0,20.0,credit,Utilities,Water,M-Pesa,,Tokens 
+2025-09-01,36,5000.0,0.0,credit,Debt Repayment,Loan,M-Pesa,,KCB Mpesa
+2025-09-02,36,100.0,0.0,credit,Housing & Rent,Cleaning,M-Pesa,,trash take out
+2025-09-02,36,100.0,11.0,credit,Gifts & Donations,Charity,M-Pesa,,Maldin
+2025-09-04,36,200.0,0.0,credit,Transport,Public Transport,M-Pesa,,boda_Kalobeyei
+2025-09-04,36,150.0,5.0,credit,Food & Beverages,Take-out,M-Pesa,,soda
+2025-09-04,36,110.0,5.0,credit,Transport,Parking,M-Pesa,,WIL 
+2025-09-04,36,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,za
+2025-09-05,36,32500.0,0.0,debit,Reimbursement,None,M-Pesa,for KCB loan repayment,
+2025-09-05,36,33087.0,0.0,credit,Debt Repayment,Loan,M-Pesa,,KCB Mpesa
+2025-09-05,36,2000.0,0.0,debit,Windfall,None,M-Pesa,dad,
+2025-09-05,36,1000.0,13.0,credit,Transport,transit fee,M-Pesa,,groceries delivery
+2025-09-05,36,0.0,33.0,credit,Miscellaneous,Transaction charges,M-Pesa,,mpesa to Em
+2025-09-05,36,2546.52,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,M
+2025-09-05,36,0.0,90.0,credit,Miscellaneous,Transaction charges,M-Pesa,,mpesa from M
+2025-09-05,36,10000.0,0.0,credit,lent out,private loans,M-Pesa,,mpesa to Teki
+2025-09-05,36,2157.89,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,M
+2025-09-06,36,20.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-09-06,36,80.0,0.0,credit,Transport,Public Transport,M-Pesa,,F
+2025-09-06,36,3410.0,0.0,credit,Gifts & Donations,Family Support,M-Pesa,,mum's medicine
+2025-09-06,36,200.0,5.0,credit,Transport,transit fee,M-Pesa,,dad's medicine
+2025-09-06,36,280.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,Paulman's cookies
+2025-09-06,36,1230.0,0.0,credit,Gifts & Donations,Family Support,M-Pesa,,shopping
+2025-09-06,36,100.0,0.0,credit,Transport,Public Transport,M-Pesa,,to Greatwall garden
+2025-09-06,36,5000.0,0.0,debit,Windfall,None,M-Pesa,mum,
+2025-09-06,36,4772.87,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,F
+2025-09-06,36,500.0,0.0,credit,Gifts & Donations,Family Support,M-Pesa,,mum's battery
+2025-09-06,36,120.0,7.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-09-06,36,100.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-09-07,36,26000.0,0.0,debit,Loan,None,M-Pesa,KCB Mpesa,
+2025-09-07,36,504.87,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,F
+2025-09-07,36,0.0,72.0,credit,Miscellaneous,Transaction charges,M-Pesa,,mpesa to NCBA
+2025-09-08,37,10.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-09-08,37,100.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-09-08,37,70.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,Snacks at the office
+2025-09-08,37,250.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,lunch at the office
+2025-09-09,37,80.0,0.0,credit,Transport,Public Transport,M-Pesa,,to work
+2025-09-09,37,110874.0,0.0,debit,Reimbursement,None,M-Pesa,KDI - kayole power connection,
+2025-09-09,37,279.64,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,F
+2025-09-09,37,210.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-09-09,37,50.0,0.0,credit,Transport,Public Transport,M-Pesa,,
+2025-09-09,37,1000.0,0.0,debit,Debtors,None,M-Pesa,Mercy,
+2025-09-10,37,50.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-09-10,37,1640.0,45.0,credit,Food & Beverages,Market,M-Pesa,,Ndunyo
+2025-09-10,37,50.0,0.0,credit,Transport,Public Transport,M-Pesa,,Ndunyo
+2025-09-10,37,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,
+2025-09-10,37,110874.0,108.0,credit,Miscellaneous,Other,M-Pesa,,Kayole KPLC new connection
+2025-09-10,37,150.0,0.0,credit,Transport,Public Transport,M-Pesa,,
+2025-09-10,37,250.0,7.0,credit,Food & Beverages,Take-out,M-Pesa,,lunch at work
+2025-09-10,37,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,from work
+2025-09-10,37,98500.0,0.0,debit,Stipend,None,M-Pesa,KDI,
+2025-09-11,37,80.0,0.0,credit,Transport,Public Transport,M-Pesa,,to work
+2025-09-11,37,300.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,to work
+2025-09-11,37,3000.0,39.0,credit,Miscellaneous,Other,M-Pesa,,work 
+2025-09-11,37,27140.0,0.0,credit,Miscellaneous,Other,M-Pesa,,work paid to Java
+2025-09-11,37,12252.0,57.0,credit,Miscellaneous,Other,M-Pesa,,reinbursement to KDI
+2025-09-11,37,57.21,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,F
+2025-09-12,37,594.0,10.0,credit,Transport,transit fee,M-Pesa,,Expressway
+2025-09-12,37,500.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,to JKIA
+2025-09-12,37,3.25,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,F
+2025-09-12,37,1040.0,15.0,credit,Food & Beverages,Take-out,M-Pesa,,JKIA cafe
+2025-09-11,37,20.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-09-11,37,246.0,0.0,credit,Food & Beverages,Supermarket,M-Pesa,,Jaza
+2025-09-12,37,1000.0,10.0,credit,Education,Professional fees (CPD),M-Pesa,,LSK
+2025-09-12,37,1109.88,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,M
+2025-09-12,37,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,za
+2025-09-13,37,250.0,7.0,credit,Food & Beverages,Take-out,M-Pesa,,delivery
+2025-09-13,37,110.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-09-13,37,580.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-09-13,37,0.0,196.98,credit,Miscellaneous,Transaction charges,M-Pesa,,withdrawal 24k for chama
+2025-09-13,37,5000.0,0.0,credit,Savings & Investment,Chama,Cash,,MALI savings
+2025-09-13,37,200.0,0.0,credit,Miscellaneous,Other,Cash,,MALI welfare
+2025-09-13,37,15000.0,0.0,credit,Debt Repayment,Loan,Cash,,MALI long term
+2025-09-13,37,50000.0,0.0,debit,Loan,None,Cash,MALI short term,
+2025-09-13,37,141.28,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,M
+2025-09-13,37,2029.0,7.0,credit,Food & Beverages,Supermarket,M-Pesa,,Carrefour
+2025-09-13,37,610.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-09-13,37,21933.0,80.0,credit,Miscellaneous,Work expense,M-Pesa,,Dar expenses
+2025-09-14,37,0.0,78.0,credit,Miscellaneous,Transaction charges,M-Pesa,,mpesa to F
+2025-09-15,38,30.0,0.0,credit,Utilities,Airtime,M-Pesa,,m
+2025-09-15,38,100.0,0.0,credit,Housing & Rent,Cleaning,M-Pesa,,garbage disposal
+2025-09-17,38,1500.0,23.0,credit,Gifts & Donations,Family Support,M-Pesa,,to Mercy
+2025-09-18,38,243.0,0.0,credit,Food & Beverages,Supermarket,M-Pesa,,Jaza
+2025-09-18,38,40.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-09-20,38,160.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-09-20,38,570.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-09-20,38,3140.0,0.0,credit,Gifts & Donations,Family Support,M-Pesa,,KFC
+2025-09-20,38,180.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-09-20,38,507.0,10.0,credit,Transport,transit fee,M-Pesa,,Expressway
+2025-09-20,38,695.0,0.0,credit,Gifts & Donations,Family Support,M-Pesa,,jaza
+2025-09-20,38,2440.0,46.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-09-20,38,337.0,5.0,credit,Transport,transit fee,M-Pesa,,Expressway
+2025-09-20,38,1553.0,0.0,credit,Food & Beverages,Supermarket,M-Pesa,,Quickmart
+2025-09-20,38,400.0,0.0,credit,Miscellaneous,Other,M-Pesa,,rolling paper
+2025-09-20,38,60.0,0.0,credit,Transport,Public Transport,M-Pesa,,matatu
+2025-09-22,39,40.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-09-22,39,0.0,57.0,credit,Miscellaneous,Transaction charges,M-Pesa,,Mpesa to F
+2025-09-22,39,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,za
+2025-09-23,39,1000.0,0.0,debit,Windfall,None,M-Pesa,Phillip,
+2025-09-14,37,40054.0,108.0,credit,Savings & Investment,Chama,M-Pesa,,Empowerment
+2025-09-24,39,2000.0,33.0,credit,Gifts & Donations,Family Support,M-Pesa,,to Mercy
+2025-09-01,36,820.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,Angani bistro WIL
+2025-09-01,36,5235.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,kakumatt
+2025-09-01,36,200.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,Camel hotel
+2025-09-02,36,700.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,Camel hotel
+2025-09-02,36,2100.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,Cairo
+2025-09-03,36,1000.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,Tess
+2025-09-03,36,2800.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,Ato Rites
+2025-09-03,36,4200.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,Cradle
+2025-09-03,36,400.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,Cradle
+2025-09-04,36,200.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,breakfast
+2025-09-04,36,400.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,swimming shorts
+2025-09-06,36,1023.12,0.0,credit,Debt Repayment,Loan,Bank Transfer,,NCBA personal loan
+2025-09-07,36,25045.22,0.0,credit,Debt Repayment,Loan,Bank Transfer,,NCBA personal loan
+2025-09-08,37,100.0,0.0,credit,Transport,Public Transport,Bank Transfer,,metro
+2025-09-25,39,660.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber to work
+2025-09-25,39,130.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro from work
+2025-09-25,39,10.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-09-26,39,40.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-09-26,39,11390.91,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,F
+2025-09-26,39,1862.95,0.0,credit,Subscriptions,Membership fees,M-Pesa,,Dropbox
+2025-09-26,39,0.0,13.0,credit,Miscellaneous,Transaction charges,M-Pesa,,to Em
+2025-09-26,39,2105.0,33.0,credit,Gifts & Donations,Gifts,M-Pesa,,Ankara to moms
+2025-09-26,39,169.0,0.0,credit,Utilities,Airtime,M-Pesa,,F
+2025-09-28,39,250.0,0.0,credit,Utilities,Airtime,M-Pesa,,F
+2025-09-27,39,1500.0,0.0,credit,Debt Repayment,Loan,M-Pesa,,KCB Mpesa_F
+2025-09-27,39,1000.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-09-27,39,20.0,0.0,debit,Windfall,None,M-Pesa,stranger,
+2025-09-29,40,100.0,0.0,credit,Housing & Rent,Cleaning,M-Pesa,,garbage collection
+2025-09-28,39,59.99999999999999,0.0,credit,Transport,Public Transport,M-Pesa,,to Karen
+2025-09-28,39,700.0,0.0,credit,Food & Beverages,Supermarket,M-Pesa,,quickmart
+2025-09-28,39,9786.0,0.0,credit,Food & Beverages,Supermarket,M-Pesa,,Carrefour
+2025-09-28,39,240.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-09-28,39,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,Za
+2025-09-29,40,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro to work
+2025-09-29,40,99.0,0.0,credit,Utilities,Airtime,M-Pesa,,F
+2025-09-29,40,300.0,7.0,credit,Transport,Public Transport,M-Pesa,,boda boda
+2025-09-30,40,36576.0,0.0,credit,Debt Repayment,Loan,M-Pesa,,KCB Mpesa_F
+2025-09-30,40,0.0,57.0,credit,Miscellaneous,Transaction charges,M-Pesa,,Transfer to NCBA
+2025-09-30,40,100.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-09-30,40,11340.0,0.0,debit,Loan,None,M-Pesa,KCB Mpesa_F,
+2025-09-30,40,11340.0,57.0,credit,Gifts & Donations,Family Support,M-Pesa,,Greenmont
+2025-09-30,40,1500.0,0.0,debit,Loan,None,M-Pesa,KCB Mpesa,
+2025-09-30,40,490.0,5.0,credit,Gifts & Donations,Family Support,M-Pesa,,Greenmont
+2025-09-30,40,130.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-09-30,40,110.0,7.0,credit,Food & Beverages,Market,M-Pesa,,Tomatoes
+2025-10-01,40,10900.0,0.0,debit,Debtors,None,M-Pesa,Teki,
+2025-10-01,40,10000.0,0.0,credit,Debt Repayment,Loan,M-Pesa,,KCB Mpesa_M
+2025-10-01,40,600.0,0.0,credit,Personal Care,Salon,M-Pesa,,Jefline
+2025-10-01,40,200.0,7.0,credit,Food & Beverages,Take-out,M-Pesa,,Samosa
+2025-10-01,40,100.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,Mutura
+2025-10-01,40,850.0,13.0,credit,Housing & Rent,Cleaning,M-Pesa,,Joyce
+2025-10-01,40,570.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-10-01,40,50.0,0.0,credit,Utilities,Airtime,M-Pesa,,F
+2025-10-01,40,170.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro
+2025-10-03,40,10033.0,0.0,debit,Windfall,None,M-Pesa,mum,
+2025-10-03,40,0.0,57.0,credit,Miscellaneous,Transaction charges,M-Pesa,,Mpesa to M
+2025-10-03,40,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,Za
+2025-10-03,40,0.0,15.0,credit,Miscellaneous,Transaction charges,M-Pesa,,mpesa to NCBA
+2025-10-03,40,12500.0,0.0,debit,Reimbursement,None,M-Pesa,KDI,
+2025-10-03,40,10703.06,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,
+2025-10-03,40,12500.0,57.0,credit,Miscellaneous,Work expense,M-Pesa,,NCWSC
+2025-10-03,40,4962.0,0.0,credit,Debt Repayment,Loan,M-Pesa,,KCB Mpesa
+2025-10-04,40,3210.0,84.0,credit,Food & Beverages,Market,M-Pesa,,Ndunyo market
+2025-10-04,40,30.0,0.0,credit,Transport,Public Transport,M-Pesa,,tuk tuk
+2025-10-04,40,659.0,0.0,credit,Food & Beverages,Supermarket,M-Pesa,,Jaza
+2025-10-04,40,3200.0,0.0,debit,Loan,None,M-Pesa,KCB Mpesa,
+2025-10-04,40,3190.0,17.54,credit,Utilities,LPG,M-Pesa,,Afrigas
+2025-10-04,40,500.0,0.0,debit,Loan,None,M-Pesa,KCB Mpesa,
+2025-10-04,40,150.0,7.0,credit,Transport,transit fee,M-Pesa,,LPG delivery
+2025-09-26,39,10750.0,0.0,debit,Loan,None,Bank Transfer,NCBA instant pesa,
+2025-09-26,39,116496.0,0.0,debit,Salary,None,Bank Transfer,KDI_Sep,
+2025-10-06,41,0.0,7.0,credit,Miscellaneous,Transaction charges,M-Pesa,,mpesa to F
+2025-10-06,41,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,Za
+2025-10-06,41,1277.94,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,M
+2025-10-06,41,590.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber to work
+2025-10-06,41,500.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber from work
+2025-10-07,41,130.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro to work
+2025-10-07,41,500.0,7.0,credit,Food & Beverages,Take-out,M-Pesa,,beer district 
+2025-10-07,41,60.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro from work
+2025-10-09,41,50.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro to work
+2025-10-09,41,80.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro to bank
+2025-10-09,41,520.0,10.0,credit,Miscellaneous,Other,M-Pesa,,bank card replacement
+2025-10-09,41,5000.0,0.0,debit,Loan,None,M-Pesa,from Mum,
+2025-10-09,41,4100.0,0.0,credit,Utilities,Internet,M-Pesa,,Safaricom Home
+2025-10-10,41,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,Za
+2025-10-09,41,20.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-10-10,41,2057.0,33.0,credit,Food & Beverages,Take-out,M-Pesa,,Uber Eats
+2025-10-11,41,13000.0,0.0,debit,Loan,None,M-Pesa,KCB Mpesa,
+2025-10-11,41,2007.82,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,M
+2025-10-11,41,0.0,100.0,credit,Miscellaneous,Transaction charges,M-Pesa,,mpesa to F
+2025-10-11,41,200.0,7.0,credit,Miscellaneous,Transaction charges,M-Pesa,,mpesa to Teki for chama
+2025-10-11,41,30.0,0.0,credit,Transport,Public Transport,M-Pesa,,to bank
+2025-10-11,41,4925.0,0.0,debit,Loan,None,M-Pesa,Mshwari F,
+2025-10-11,41,17500.0,0.0,debit,Loan,None,M-Pesa,KCB Mpesa F,
+2025-10-11,41,7667.69,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,F
+2025-10-11,41,0.0,108.0,credit,Miscellaneous,Transaction charges,M-Pesa,,to Teki for chama
+2025-10-11,41,5000.0,0.0,credit,Savings & Investment,Chama,M-Pesa,,MALI
+2025-10-11,41,25000.0,0.0,credit,Debt Repayment,Loan,M-Pesa,,MALI
+2025-10-11,41,400.0,0.0,credit,Miscellaneous,Other,M-Pesa,,MALI welfare and fine
+2025-10-12,41,100.0,0.0,credit,Food & Beverages,Market,M-Pesa,,John @juice
+2025-10-12,41,150.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-10-12,41,2000.0,20.0,credit,Utilities,Electricity,M-Pesa,,tokens
+2025-10-07,41,1700.0,0.0,credit,Miscellaneous,Other,Bank Transfer,,vape
+2025-10-07,41,200.0,0.0,credit,Transport,Public Transport,Bank Transfer,,boda
+2025-10-08,41,110.0,0.0,credit,Transport,Public Transport,Bank Transfer,,Metro to/from work
+2025-10-08,41,100.0,0.0,credit,Personal Care,Apparel,Bank Transfer,,shoe cleaning
+2025-10-08,41,1500.0,0.0,credit,Personal Care,Salon,Bank Transfer,,F
+2025-10-08,41,200.0,0.0,credit,Transport,Public Transport,Bank Transfer,,boda
+2025-10-08,41,700.0,0.0,credit,Transport,Cab/taxi,Bank Transfer,,from La Baita
+2025-10-09,41,400.0,0.0,credit,Miscellaneous,Other,Bank Transfer,,NCBA charges
+2025-10-09,41,100.0,0.0,credit,Food & Beverages,Take-out,Bank Transfer,,Mutura
+2025-10-09,41,500.0,0.0,credit,Miscellaneous,Other,Bank Transfer,,NCBA bank charges
+2025-10-09,41,6747.0,0.0,credit,Food & Beverages,Supermarket,Bank Transfer,,Carrefour
+2025-10-11,41,14389.0,0.0,debit,Bonus,None,Cash,MALI,
+2025-10-13,42,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro to work
+2025-10-13,42,80.0,0.0,credit,Food & Beverages,Take-out,M-Pesa,,snack at work
+2025-10-13,42,130.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro from work
+2025-10-13,42,60000.0,108.0,credit,Housing & Rent,Rent,M-Pesa,,Meadows_Oct
+2025-10-14,42,110.0,0.0,credit,Transport,Public Transport,M-Pesa,,Metro to work
+2025-10-14,42,28000.0,0.0,debit,Stipend,None,M-Pesa,KDI_Kalobeyei visit 2 sustenance,
+2025-10-14,42,12774.91,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,
+2025-10-14,42,300.0,7.0,credit,Transport,Public Transport,M-Pesa,,Metro from work
+2025-10-14,42,500.0,7.0,credit,Gifts & Donations,Charity,M-Pesa,,to Jackie
+2025-10-14,42,1300.0,23.0,credit,Miscellaneous,Other,M-Pesa,,za
+2025-10-15,42,570.0,13.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-10-15,42,5000.0,57.0,credit,Debt Repayment,Loan,M-Pesa,,mum
+2025-10-15,42,150.0,5.0,credit,Food & Beverages,Take-out,M-Pesa,,lunch at work
+2025-10-15,42,340.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber to WIL
+2025-10-15,42,560.0,21.0,credit,Transport,Cab/taxi,M-Pesa,,Uber from WIL
+2025-10-15,42,1500.0,0.0,debit,Stipend,None,M-Pesa,legal consultation,
+2025-10-15,42,735.28,0.0,credit,Subscriptions,Membership fees,M-Pesa,,Apple itunes
+2025-10-16,42,0.0,21.6,credit,Miscellaneous,Transaction charges,M-Pesa,,from Fingo
+2025-10-16,42,1271.8,0.0,credit,Debt Repayment,Fuliza,M-Pesa,,M
+2025-10-16,42,20.0,0.0,credit,Utilities,Airtime,M-Pesa,,M
+2025-10-16,42,1104.0,23.0,credit,Food & Beverages,Take-out,M-Pesa,,Nicks
+2025-10-16,42,558.0,13.2,credit,Personal Care,Toiletries,M-Pesa,,
+2025-10-16,42,1000.0,0.0,debit,Windfall,None,M-Pesa,from Mimi,
+2025-10-16,42,660.0,10.0,credit,Miscellaneous,Transaction charges,M-Pesa,,I &  M a/c opening Terralens
+2025-10-16,42,300.0,7.0,credit,Transport,Cab/taxi,M-Pesa,,Uber
+2025-10-16,42,0.0,23.0,credit,Miscellaneous,Transaction charges,M-Pesa,,mpesa to M
+2025-10-16,42,3125.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,Kakumatt
+2025-10-16,42,290.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,Camels
+2025-10-17,42,500.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,bundles
+2025-10-17,42,250.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,Camels
+2025-10-17,42,120.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,bundles
+2025-10-17,42,415.03,0.0,credit,Education,Tuition,M-Pesa,,Coursera
+2025-10-17,42,186.3,0.0,credit,Subscriptions,monthly fees,M-Pesa,,Showmax mobile
+2025-10-18,42,50.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,bundles
+2025-10-18,42,2960.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,Vanillas
+2025-10-18,42,1250.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,Cradle
+2025-10-18,42,100.0,0.0,credit,Housing & Rent,Cleaning,M-Pesa,,garbage disposal
+2025-10-19,42,250.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,bundles
+2025-10-19,42,850.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,Cairo
+2025-10-19,42,200.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,boda
+2025-10-19,42,500.0,0.0,credit,Miscellaneous,Work expense,M-Pesa,,Cairo
+2025-10-13,42,25715.54,0.0,credit,Debt Repayment,Loan,Bank Transfer,,NCBA personal loan
+2025-10-13,42,100.0,0.0,credit,Transport,Public Transport,Bank Transfer,,matatu
+2025-10-13,42,60774.0,3225.6,debit,Loan,None,Bank Transfer,NCBA personal loan,
+2025-10-16,42,720.0,0.0,credit,Miscellaneous,Work expense,Credit Card,,Angani bistro
+2025-10-18,42,200.0,0.0,credit,Miscellaneous,Work expense,Bank Transfer,,Kakuma 1 hotel
+2025-10-18,42,650.0,0.0,credit,Miscellaneous,Work expense,Credit Card,,Cradle
+2025-07-03,27,372.16,0.0,debit,MPESA overdraft,None,M-Pesa,fuliza,

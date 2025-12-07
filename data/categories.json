@@ -1,0 +1,113 @@
+{
+  "Food & Beverages": [
+    "Supermarket",
+    "Market",
+    "Take-out"
+  ],
+  "Transport": [
+    "Fuel",
+    "Public Transport",
+    "Cab/taxi",
+    "Parking",
+    "transit fee"
+  ],
+  "Housing & Rent": [
+    "Rent",
+    "Maintenance",
+    "Cleaning"
+  ],
+  "Shopping": [
+    "electronics",
+    "furniture & decor",
+    "household items",
+    "plants"
+  ],
+  "Utilities": [
+    "Electricity",
+    "Water",
+    "Internet",
+    "Airtime",
+    "LPG"
+  ],
+  "Health": [
+    "Hospital",
+    "Medicine",
+    "Insurance"
+  ],
+  "Education": [
+    "School fees",
+    "Books",
+    "Tuition",
+    "Professional fees (CPD)"
+  ],
+  "Entertainment": [
+    "Netflix",
+    "Outings",
+    "Events"
+  ],
+  "Personal Care": [
+    "Salon",
+    "Toiletries",
+    "Apparel"
+  ],
+  "Savings & Investment": [
+    "Mshwari",
+    "Sacco",
+    "Chama",
+    "MMF"
+  ],
+  "Debt Repayment": [
+    "Loan",
+    "Fuliza",
+    "loan expenses"
+  ],
+  "lent out": [
+    "private loans",
+    "interest"
+  ],
+  "Subscriptions": [
+    "annual fees",
+    "monthly fees",
+    "Membership fees"
+  ],
+  "Gifts & Donations": [
+    "Gifts",
+    "Charity",
+    "Family Support"
+  ],
+  "Miscellaneous": [
+    "Other",
+    "Transaction charges",
+    "Work expense"
+  ],
+  "income_categories": [
+    "Bonus",
+    "Debtors",
+    "Dividends",
+    "Honorarium",
+    "Loan",
+    "MPESA overdraft",
+    "Reimbursement",
+    "Salary",
+    "Savings",
+    "Scholarship Fund",
+    "Stipend",
+    "Windfall"
+  ],
+  "expense_categories": [
+    "Food & Beverages",
+    "Transport",
+    "Housing & Rent",
+    "Shopping",
+    "Utilities",
+    "Health",
+    "Education",
+    "Entertainment",
+    "Personal Care",
+    "Savings & Investment",
+    "Debt Repayment",
+    "lent out",
+    "Gifts & Donations",
+    "Miscellaneous"
+  ]
+}

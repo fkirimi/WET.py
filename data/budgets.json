@@ -1,0 +1,51 @@
+[
+  {
+    "Transaction Name": [
+      "Opening Balance"
+    ],
+    "Date": [],
+    "Amount (Kes)": [
+      0.0
+    ],
+    "Note": [
+      "Initial balance"
+    ],
+    "Status": [
+      "Confirmed"
+    ],
+    "Transaction type": [],
+    "Category": []
+  },
+  {
+    "period": "October 2025 - Week 43",
+    "overall_budget": 45000,
+    "items": [
+      {
+        "category": "Transport",
+        "subcategory": "Fuel",
+        "amount": 10000
+      },
+      {
+        "category": "Personal Care",
+        "subcategory": "Toiletries",
+        "amount": 5000
+      }
+    ]
+  },
+  {
+    "period": "November 2025 - Week 44",
+    "overall_budget": 36500,
+    "items": [
+      {
+        "category": "Health",
+        "subcategory": "Hospital",
+        "amount": 12887
+      },
+      {
+        "category": "Education",
+        "subcategory": "Books",
+        "amount": 3300
+      }
+    ]
+  }
+]
